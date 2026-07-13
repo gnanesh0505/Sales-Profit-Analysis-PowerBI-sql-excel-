@@ -180,4 +180,5 @@ Focus on:
 Final Answer:
 “The business should focus on segments that generate sustainable profit margins, such as Small Business or Government, while re-evaluating the Enterprise segment due to its negative profitability.”
 
+![Power BI Report](Screenshot%202026-07-13%20164758.png)
 
